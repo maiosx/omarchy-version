@@ -57,6 +57,17 @@ BarWidget {
     bar: root.bar
     text: root.label
     tooltipText: "Omarchy build (click for fastfetch)"
+
+    Rectangle {
+      anchors.fill: parent
+      anchors.margins: 1
+      radius: height / 2
+      color: "#1AFFFFFF"
+      border.color: "#33FFFFFF"
+      border.width: 1
+      z: -1
+    }
+
     onPressed: function(buttonCode) {
       if (buttonCode === Qt.LeftButton) root.openFastfetch()
     }
